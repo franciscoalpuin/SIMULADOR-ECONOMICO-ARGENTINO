@@ -28,6 +28,7 @@ La aplicación está compilada en un **único archivo HTML autocontenido**, por 
 Se trata de un **modelo macroeconómico didáctico y simplificado** orientado a ilustrar mecanismos de transmisión, direcciones de cambio y órdenes de magnitud. No constituye una herramienta de pronóstico econométrico. Todas las fuentes estadísticas, supuestos de elasticidad y variables sin dato oficial se encuentran documentados dentro del botón **Fuentes** de la aplicación.
 
 ## Créditos técnicos y licencia
+<img width="1917" height="1078" alt="Captura de pantalla 2026-12-19 184412" src="https://github.com/user-attachments/assets/8ce132ee-9309-4d52-b538-39abe23047a0" />
 
 * **Motor 3D:** Three.js (Licencia MIT).
 * **Cartografía y relieve:** Natural Earth (dominio público) y NOAA ETOPO.
